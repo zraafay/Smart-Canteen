@@ -7,7 +7,7 @@
  * 
  * GROUP MEMBERS:
  * - Moosa Imran     (Roll: 2503499) - Lead Developer
- * - Raafay Zeeshan  (Roll: 2503516) - System Architecture  
+ * - Raafay Zeeshan  (Roll: 2503516) - Systems Architecture  
  * - Hanan           (Roll: 2503508) - Database Design
  * - Asfand          (Roll: 2503543) - User Interface
  * 
